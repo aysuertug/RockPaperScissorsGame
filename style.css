@@ -1,0 +1,80 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.gameContainer {
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px,
+        rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    width: 500px;
+  height: 565px;
+    border-radius: 20px;
+}
+
+.header {
+    background: pink;
+    color: white;
+    border-radius: 20px 20px 0 0;
+    height: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    margin: 0;
+}
+
+h2 {
+    text-align: center;
+}
+
+.playerContainer {
+    display: flex;
+    justify-content: space-around;
+}
+
+.icon1 {
+    font-size: 45px;
+    color: blue;
+    cursor: pointer;
+}
+
+.icon2 {
+    font-size: 45px;
+    color: red;
+    cursor: pointer;
+}
+
+.computerContainer {
+    display: flex;
+    justify-content: space-around;
+}
+
+.margin {
+    margin-top: 65px;
+}
+
+.resetContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    margin-top: 70px;
+}
+
+.resultText{
+    margin: 20px;
+    text-align: center;
+}
+
+.selected{
+    color: black !important;
+}

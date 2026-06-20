@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oyun Projesi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+    <div class="gameContainer">
+        <div class="header">
+            <h1>Taş Kağıt Makas Oyunu</h1>
+        </div>
+
+        <h2>Can Boz <span class="choice" id="playerturn"></span>- skor: <span id="playerScor"></span></h2>
+        <div class="playerContainer" id="playerContainer">
+            <i class="icon1 fa-regular fa-hand-back-fist" id="playerRock" title="taş" onclick="select('rock')"></i>
+            <i class="icon1 fa-regular fa-hand" id="playerHand" title="kağıt" onclick="select('paper')"></i>
+            <i class="icon1 fa-regular fa-hand-scissors" id="playerScissors" title="makas" onclick="select('scissors')"></i>
+        </div>
+        <h2 class="margin">Osman <span class="choice" id="computerturn"></span>- skor: <span id="computerScor"></span></h2>
+        <div class="computerContainer" id="computerContainer">
+            <i class="icon2 fa-regular fa-hand-back-fist" id="computerRock" title="taş"></i>
+            <i class="icon2 fa-regular fa-hand" id="computerHand" title="kağıt"></i>
+            <i class="icon2 fa-regular fa-hand-scissors" id="computerScissors" title="makas"></i>
+
+        </div>
+        <div class="resetContainer"><i class="fa-solid fa-arrows-rotate" title="sıfırla" onclick="resetAll()"></i>
+        </div>
+        <div class="resultContainer">
+            <h1 class="resultText" id="resultText"></h1>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <script src="confetti.js"></script>
+</body>
+
+</html>
